@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto Garagem Custom</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #121212; color: #f4f4f4; padding: 20px; }
+    header { text-align: center; padding: 20px 0; border-bottom: 2px solid #ff3e3e; margin-bottom: 30px; }
+    h1 { color: #ff3e3e; letter-spacing: 1px; }
+    .catalog { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
+    .card { background-color: #1e1e1e; border-radius: 8px; overflow: hidden; border: 1px solid #333; transition: transform 0.2s; }
+    .card:hover { transform: translateY(-5px); border-color: #ff3e3e; }
+    .card img { width: 100%; height: 180px; object-fit: cover; }
+    .card-content { padding: 15px; }
+    .card h3 { color: #fff; margin-bottom: 8px; font-size: 1.1rem; }
+    .card p { color: #aaa; font-size: 0.9rem; margin-bottom: 12px; }
+    .price { font-weight: bold; color: #2ecc71; font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Projeto Garagem & Catálogo de Peças</h1>
+    <p>Especificações técnicas e componentes do veículo</p>
+  </header>
+
+  <main class="catalog">
+    <div class="card">
+      <img src="img/turbo.jpg" alt="Kit Turbo">
+      <div class="card-content">
+        <h3>Kit Turbo T3/T4</h3>
+        <p>Aumento de pressão até 1.5 bar para motores 4 cilindros.</p>
+        <span class="price">R$ 2.500,00</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img/rodas.jpg" alt="Jogo de Rodas">
+      <div class="card-content">
+        <h3>Rodas Esportivas Aro 18</h3>
+        <p>Acabamento diamantado com furação 5x112 e tala 8.5.</p>
+        <span class="price">R$ 4.200,00</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img/escapamento.jpg" alt="Escapamento Inox">
+      <div class="card-content">
+        <h3>Escapamento Full Inox 3"</h3>
+        <p>Ponteira dupla e ronco encorpado sem ressonância interna.</p>
+        <span class="price">R$ 1.800,00</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img/suspensao.jpg" alt="Suspensão a Ar">
+      <div class="card-content">
+        <h3>Kit Suspensão a Ar</h3>
+        <p>Bloco de válvulas com controle via Bluetooth e sensores.</p>
+        <span class="price">R$ 5.500,00</span>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
