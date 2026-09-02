@@ -9,6 +9,10 @@
     body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #121212; color: #f4f4f4; padding: 20px; }
     header { text-align: center; padding: 20px 0; border-bottom: 2px solid #ff3e3e; margin-bottom: 30px; }
     h1 { color: #ff3e3e; letter-spacing: 1px; }
+
+    .section-title { text-align: center; color: #ff3e3e; margin: 40px 0 20px; font-size: 1.5rem; }
+
+    /* Grid do Catálogo */
     .catalog { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
     .card { background-color: #1e1e1e; border-radius: 8px; overflow: hidden; border: 1px solid #333; transition: transform 0.2s; }
     .card:hover { transform: translateY(-5px); border-color: #ff3e3e; }
@@ -17,6 +21,15 @@
     .card h3 { color: #fff; margin-bottom: 8px; font-size: 1.1rem; }
     .card p { color: #aaa; font-size: 0.9rem; margin-bottom: 12px; }
     .price { font-weight: bold; color: #2ecc71; font-size: 1.1rem; }
+
+    /* Seção de Depoimentos */
+    .reviews { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto 40px; }
+    .review-card { background-color: #1e1e1e; border-left: 4px solid #ff3e3e; padding: 20px; border-radius: 6px; border-top: 1px solid #333; border-right: 1px solid #333; border-bottom: 1px solid #333; }
+    .review-card p { font-style: italic; color: #ccc; margin-bottom: 15px; font-size: 0.95rem; line-height: 1.4; }
+    .author { display: flex; align-items: center; gap: 12px; }
+    .author img { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; border: 1px solid #ff3e3e; }
+    .author-info h4 { color: #fff; font-size: 0.95rem; }
+    .author-info span { color: #888; font-size: 0.8rem; }
   </style>
 </head>
 <body>
@@ -28,7 +41,7 @@
 
   <main class="catalog">
     <div class="card">
-      <img src="img/turbo.jpg" alt="Kit Turbo">
+      <img src="img/turbo.jpg" alt="Kit Turbo" loading="lazy">
       <div class="card-content">
         <h3>Kit Turbo T3/T4</h3>
         <p>Aumento de pressão até 1.5 bar para motores 4 cilindros.</p>
@@ -37,7 +50,7 @@
     </div>
 
     <div class="card">
-      <img src="img/rodas.jpg" alt="Jogo de Rodas">
+      <img src="img/rodas.jpg" alt="Jogo de Rodas" loading="lazy">
       <div class="card-content">
         <h3>Rodas Esportivas Aro 18</h3>
         <p>Acabamento diamantado com furação 5x112 e tala 8.5.</p>
@@ -46,7 +59,7 @@
     </div>
 
     <div class="card">
-      <img src="img/escapamento.jpg" alt="Escapamento Inox">
+      <img src="img/escapamento.jpg" alt="Escapamento Inox" loading="lazy">
       <div class="card-content">
         <h3>Escapamento Full Inox 3"</h3>
         <p>Ponteira dupla e ronco encorpado sem ressonância interna.</p>
@@ -55,14 +68,69 @@
     </div>
 
     <div class="card">
-      <img src="img/suspensao.jpg" alt="Suspensão a Ar">
+      <img src="img/suspensao.jpg" alt="Suspensão a Ar" loading="lazy">
       <div class="card-content">
         <h3>Kit Suspensão a Ar</h3>
         <p>Bloco de válvulas com controle via Bluetooth e sensores.</p>
         <span class="price">R$ 5.500,00</span>
       </div>
     </div>
+
+    <div class="card">
+      <img src="img/intercooler.jpg" alt="Intercooler Frontal" loading="lazy">
+      <div class="card-content">
+        <h3>Intercooler Frontal Plug & Play</h3>
+        <p>Resfriamento de ar otimizado para motores turbo de fábrica.</p>
+        <span class="price">R$ 1.400,00</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img/remap.jpg" alt="Remap ECU" loading="lazy">
+      <div class="card-content">
+        <h3>Reprogramação ECU Stage 2</h3>
+        <p>Ganho de potência, remoção do limitador e pops & bangs.</p>
+        <span class="price">R$ 1.600,00</span>
+      </div>
+    </div>
   </main>
+
+  <h2 class="section-title">Depoimentos dos Clientes</h2>
+
+  <section class="reviews">
+    <div class="review-card">
+      <p>"O kit turbo mudou totalmente o projeto. Entrega de potência lisa e componentes de altíssima qualidade."</p>
+      <div class="author">
+        <img src="img/cliente1.jpg" alt="Foto de Ricardo Santos">
+        <div class="author-info">
+          <h4>Ricardo Santos</h4>
+          <span>Dono de Golf GTI</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <p>"A suspensão a ar responde super rápido no aplicativo. O acabamento dos blocos de válvula é top."</p>
+      <div class="author">
+        <img src="img/cliente2.jpg" alt="Foto de Juliana Lima">
+        <div class="author-info">
+          <h4>Juliana Lima</h4>
+          <span>Dona de Civic Si</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <p>"O escapamento full inox ficou perfeito. Ronco grave em giros altos e sem incomodar dentro da cabine."</p>
+      <div class="author">
+        <img src="img/cliente3.jpg" alt="Foto de Lucas Mendes">
+        <div class="author-info">
+          <h4>Lucas Mendes</h4>
+          <span>Dono de Lancer Ralliart</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
 </body>
 </html>
